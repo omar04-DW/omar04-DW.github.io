@@ -189,6 +189,19 @@ section.block { padding: 130px 0; position: relative; }
 .card.wide .card-top { grid-column: span 2; }
 .card.wide .stack { grid-column: 1; }
 
+/* Outils open source */
+.tools-head { display: flex; justify-content: space-between; align-items: end; gap: 16px 48px; flex-wrap: wrap; margin: 90px 0 32px; }
+.tools-head h3 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -.035em; }
+.tools-head p { margin: 0; max-width: 520px; color: var(--muted); }
+.card.tool { display: flex; flex-direction: column; }
+.card-shot { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); margin-bottom: 24px; }
+.card.tool .card-top { margin-bottom: 22px; }
+.card.tool ul { margin-bottom: 26px; }
+.card.tool .stack { margin-top: auto; }
+.card-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 4px 0 0; font-weight: 600; }
+.card-links a { padding: 6px 0; transition: color .2s; }
+.card-links a:hover { color: var(--accent); }
+
 .more { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
 .more-box { border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 34px; }
 .more-box h3 { font-size: 22px; margin-bottom: 18px; letter-spacing: -.02em; }
